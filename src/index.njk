@@ -42,7 +42,7 @@ hero: true
       <a class="index-row" href="/code/">
         <span class="index-title">Code</span>
         <span class="index-desc">
-          {% if github.user %}{{ github.user.publicRepos }} public repos on GitHub.{% else %}Recent GitHub activity.{% endif %}
+          {% if github.counts and github.counts.total %}{{ github.counts.total }} repos on GitHub &amp; GitLab.{% else %}Recent GitHub activity.{% endif %}
         </span>
       </a>
     </li>

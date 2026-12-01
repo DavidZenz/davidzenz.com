@@ -13,17 +13,17 @@ hero: true
     </picture>
   </div>
   <div class="hero-content">
-    <span class="eyebrow">GitHub</span>
+    <span class="eyebrow">GitHub · GitLab</span>
     <h1>Code</h1>
-    {% if github.user %}
-    <p class="lede">{{ github.user.publicRepos }} public repos on GitHub.</p>
+    {% if github.counts and github.counts.total %}
+    <p class="lede">{{ github.counts.total }} repos on GitHub &amp; GitLab{% if github.counts.private %} — {{ github.counts.public }} public, {{ github.counts.private }} private{% endif %}.</p>
     {% endif %}
   </div>
 </section>
 
 <div class="wrap">
   {% if github.user %}
-  <p class="lede">{{ github.user.followers }} followers on <a class="link-underline" href="{{ github.user.htmlUrl }}">GitHub</a>.</p>
+  <p class="lede">{{ github.user.followers }} followers on <a class="link-underline" href="{{ github.user.htmlUrl }}">GitHub</a>{% if github.gitlab %} · also on <a class="link-underline" href="{{ github.gitlab.htmlUrl }}">GitLab</a>{% endif %}.</p>
   {% else %}
   <p class="notice">GitHub data unavailable at build time — try again on the next deploy.</p>
   {% endif %}
@@ -65,7 +65,7 @@ hero: true
       <li class="entry">
         <div class="entry-title"><a class="link-underline" href="{{ repo.url }}">{{ repo.name }}</a></div>
         <div class="entry-meta">
-          {% if repo.language %}{{ repo.language }}{% endif %}{% if repo.stars %} · ★ {{ repo.stars }}{% endif %}
+          {{ repo.source }}{% if repo.language %} · {{ repo.language }}{% endif %}{% if repo.stars %} · ★ {{ repo.stars }}{% endif %}
           {% if repo.description %}<br>{{ repo.description }}{% endif %}
         </div>
       </li>

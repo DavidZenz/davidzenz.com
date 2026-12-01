@@ -29,6 +29,8 @@ jobs:
       - run: npm run build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
           BANDSINTOWN_KEY_BREWTALITY: ${{ secrets.BANDSINTOWN_KEY_BREWTALITY }}
           BANDSINTOWN_KEY_METTERNICH: ${{ secrets.BANDSINTOWN_KEY_METTERNICH }}
           RUNALYZE_TOKEN: ${{ secrets.RUNALYZE_TOKEN }}
