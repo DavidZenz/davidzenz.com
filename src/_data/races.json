@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T15:29:52.062Z",
+  "fetchedAt": "2026-12-08T15:33:24.030Z",
   "races": [
     {
       "activity_id": 1063077,
@@ -946,6 +946,17 @@
       "official_time_s": null,
       "lat": 48.22368,
       "lon": 16.50324
+    },
+    {
+      "activity_id": 223822397,
+      "date": "2026-11-15",
+      "name": "Double 5k",
+      "distance_km": 5.01,
+      "official_distance_km": 5,
+      "duration_s": 1158,
+      "official_time_s": null,
+      "lat": 48.203188,
+      "lon": 16.418901
     }
   ],
   "pbs": [
