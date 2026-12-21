@@ -26,6 +26,7 @@
 /* Per-page theme accents (home / professional / music / running / code) */
 body[data-theme="home"] { --hero-bg: #0b0b0b; --hero-fg: #f5f2ec; }
 body[data-theme="professional"] {
+  --bg: #faf9f7;
   --fg: #1c1b19;
   --muted: #6f6b64;
   --border: #e6e3de;
@@ -368,13 +369,17 @@ a.release-cover:hover img { transform: scale(1.04); }
 }
 .leaflet-container { background: transparent !important; }
 .race-map-country { stroke: var(--fg); }
-.leaflet-control-zoom a, .race-map-reset a {
+/* #race-map prefix: leaflet.css loads after this file, so these need higher specificity */
+#race-map .leaflet-bar { border-color: var(--border); }
+#race-map .leaflet-bar a {
   background: var(--page-bg, var(--bg));
   color: var(--fg);
-  border-color: var(--border) !important;
+  border-color: var(--border);
 }
+#race-map .leaflet-bar a:hover { background: var(--surface); }
+#race-map .leaflet-bar a.leaflet-disabled { color: var(--muted); }
 .race-map-reset a { font-size: 1.1rem; line-height: 26px; }
-.leaflet-tooltip {
+#race-map .leaflet-tooltip {
   background: var(--page-bg, var(--bg));
   color: var(--fg);
   border: 1px solid var(--border);
@@ -383,7 +388,7 @@ a.release-cover:hover img { transform: scale(1.04); }
   font-size: .82rem;
   box-shadow: none;
 }
-.leaflet-tooltip-top:before { border-top-color: var(--border); }
+#race-map .leaflet-tooltip-top:before { border-top-color: var(--border); }
 .race-map-legend {
   display: flex;
   flex-direction: column;
