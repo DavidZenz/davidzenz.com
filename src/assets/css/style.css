@@ -367,6 +367,7 @@ a.release-cover:hover img { transform: scale(1.04); }
   height: 560px;
 }
 .leaflet-container { background: transparent !important; }
+.race-map-country { stroke: var(--fg); }
 .leaflet-control-zoom a, .race-map-reset a {
   background: var(--page-bg, var(--bg));
   color: var(--fg);

@@ -84,7 +84,8 @@
     .then(function (topology) {
       var geojson = fixAntimeridian(topojson.feature(topology, topology.objects.countries));
       L.geoJSON(geojson, {
-        style: { fill: false, color: "#ffffff", weight: 1, opacity: 0.5 },
+        // stroke color comes from CSS so it follows the light/dark theme
+        style: { className: "race-map-country", fill: false, weight: 1, opacity: 0.5 },
       }).addTo(map);
     });
 
