@@ -591,3 +591,6 @@ td { font-family: var(--serif); font-size: 1.05rem; }
 .podcast-site { display: flex; align-items: center; gap: 1rem; }
 .podcast-logo { flex: none; display: block; line-height: 0; }
 .podcast-logo img { width: 72px; height: 72px; border-radius: 12px; display: block; }
+.episode-description { margin: .6rem 0 0; }
+.episode-links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: .7rem; font-size: .9rem; }
+.episode-number { color: var(--muted); margin-right: .35rem; }

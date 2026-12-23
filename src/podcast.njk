@@ -30,6 +30,26 @@ hero: true
     </p>
   </section>
 
+  {% if podcast.episodes.length %}
+  <section>
+    <h2>Episodes</h2>
+    <ul class="entry-list">
+      {% for ep in podcast.episodes %}
+      <li class="entry">
+        <div class="entry-title">{% if ep.number !== null %}<span class="episode-number">#{{ ep.number }}</span> {% endif %}<a class="link-underline" href="{{ ep.links.apple }}" target="_blank" rel="noopener" lang="de">{{ ep.title }}</a></div>
+        <div class="entry-meta">{{ ep.date | gigDate }}{% if ep.minutes %} · {{ ep.minutes }} min{% endif %}</div>
+        {% if ep.description %}<p class="episode-description" lang="de">{{ ep.description }}</p>{% endif %}
+        <div class="episode-links">
+          <a class="link-underline" href="{{ ep.links.apple }}" target="_blank" rel="noopener" aria-label="{{ ep.title }} on Apple Podcasts">Apple Podcasts</a>
+          {% if ep.links.spotify %}<a class="link-underline" href="{{ ep.links.spotify }}" target="_blank" rel="noopener" aria-label="{{ ep.title }} on Spotify">Spotify</a>{% endif %}
+          {% if ep.links.youtube %}<a class="link-underline" href="{{ ep.links.youtube }}" target="_blank" rel="noopener" aria-label="{{ ep.title }} on YouTube">YouTube</a>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <section>
     <h2>Follow along</h2>
     <ul class="entry-list">
@@ -44,6 +64,14 @@ hero: true
           <div class="entry-title"><a class="link-underline" href="https://wirtschaftneulesen.de/" target="_blank" rel="noopener">wirtschaftneulesen.de</a></div>
           <div class="entry-meta">Project website</div>
         </div>
+      </li>
+      <li class="entry">
+        <div class="entry-title"><a class="link-underline" href="https://podcasts.apple.com/de/podcast/wirtschaft-neu-lesen/id6834777851" target="_blank" rel="noopener">Apple Podcasts</a></div>
+        <div class="entry-meta">All episodes</div>
+      </li>
+      <li class="entry">
+        <div class="entry-title"><a class="link-underline" href="https://open.spotify.com/show/1WPUwprHMZAM3TUjy8jYB4" target="_blank" rel="noopener">Spotify</a></div>
+        <div class="entry-meta">All episodes</div>
       </li>
       <li class="entry">
         <div class="entry-title"><a class="link-underline" href="https://wirtschaftneulesen.substack.com" target="_blank" rel="noopener">Newsletter on Substack</a></div>

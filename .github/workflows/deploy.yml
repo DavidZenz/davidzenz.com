@@ -34,13 +34,13 @@ jobs:
           BANDSINTOWN_KEY_BREWTALITY: ${{ secrets.BANDSINTOWN_KEY_BREWTALITY }}
           BANDSINTOWN_KEY_METTERNICH: ${{ secrets.BANDSINTOWN_KEY_METTERNICH }}
           RUNALYZE_TOKEN: ${{ secrets.RUNALYZE_TOKEN }}
-      - name: Persist race data cache
+      - name: Persist race and podcast data cache
         run: |
-          if ! git diff --quiet -- src/_data/races.json src/_data/runningStats.json; then
+          if ! git diff --quiet -- src/_data/races.json src/_data/runningStats.json src/_data/podcast.json; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add src/_data/races.json src/_data/runningStats.json
-            git commit -m "chore: update cached race data"
+            git add src/_data/races.json src/_data/runningStats.json src/_data/podcast.json
+            git commit -m "chore: update cached race and podcast data"
             git push
           fi
       - uses: actions/configure-pages@v5
