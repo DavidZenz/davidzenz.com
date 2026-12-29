@@ -1,6 +1,19 @@
 {
   "episodes": [
     {
+      "id": 1000809811380,
+      "number": 3,
+      "title": "Die erfundene Bedrohung – Andreas Hoffmann",
+      "description": "Ist Deutschlands alternde Bevölkerung wirklich das Problem für Rente, Pflege und Arbeitsmarkt? Oder machen wir die Demografie zum Sündenbock für Probleme, die andere Ursachen haben?",
+      "date": "2026-12-28T17:00:00Z",
+      "minutes": 52,
+      "links": {
+        "apple": "https://podcasts.apple.com/de/podcast/die-erfundene-bedrohung-andreas-hoffmann-wirtschaft/id6834777851?i=1000809811380",
+        "spotify": "https://open.spotify.com/episode/2c20eM5QQqS4Jst6hwB3Hx",
+        "youtube": "https://www.youtube.com/watch?v=DNXRGlylUV4"
+      }
+    },
+    {
       "id": 1000807685634,
       "number": 2,
       "title": "Visionen braucht das Land – Jochen Andritzky",
