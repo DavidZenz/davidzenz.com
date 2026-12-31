@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-30T11:56:57.481Z",
+  "fetchedAt": "2026-12-31T12:24:55.516Z",
   "distanceKm": {
-    "thisWeek": 24.2,
-    "thisMonth": 218.9,
-    "thisYear": 2367.3,
-    "total": 28995.4
+    "thisWeek": 31.2,
+    "thisMonth": 225.9,
+    "thisYear": 2374.3,
+    "total": 29002.4
   },
-  "raceCount": 87,
+  "raceCount": 88,
   "marathonCount": 17,
   "majorCount": 3
 }

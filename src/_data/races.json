@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T11:56:21.748Z",
+  "fetchedAt": "2026-12-31T12:23:58.690Z",
   "races": [
     {
       "activity_id": 1063077,
@@ -957,6 +957,17 @@
       "official_time_s": null,
       "lat": 48.203188,
       "lon": 16.418901
+    },
+    {
+      "activity_id": 236234949,
+      "date": "2026-12-31",
+      "name": "LCC Silvesterlauf",
+      "distance_km": 5.38,
+      "official_distance_km": 5,
+      "duration_s": 1187,
+      "official_time_s": null,
+      "lat": 48.212919,
+      "lon": 16.361448
     }
   ],
   "pbs": [
