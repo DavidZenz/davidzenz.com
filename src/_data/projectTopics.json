@@ -1,17 +1,17 @@
 {
-  "note": "Recurring themes across 40 wiiw research projects (2005–2028), ordered by how often they appear.",
+  "note": "Recurring themes across 39 wiiw research projects (2005–2028), ordered by how often they appear.",
   "source": "https://wiiw.ac.at/files/staff/list-of-projects/list-of-projects-david-zenz-s-1199.pdf",
-  "fetchedAt": "2026-12-01T20:13:07.756Z",
-  "projectCount": 40,
+  "fetchedAt": "2027-01-01T10:31:13.209Z",
+  "projectCount": 39,
   "topics": [
     {
-      "label": "International trade",
+      "label": "Macroeconomic forecasting & scenarios",
       "count": 14,
       "weight": 3
     },
     {
-      "label": "Macroeconomic forecasting & scenarios",
-      "count": 14,
+      "label": "International trade",
+      "count": 13,
       "weight": 3
     },
     {
@@ -41,16 +41,11 @@
     },
     {
       "label": "Productivity & growth accounting",
-      "count": 10,
-      "weight": 3
-    },
-    {
-      "label": "Demographic change & skills",
-      "count": 8,
+      "count": 9,
       "weight": 2
     },
     {
-      "label": "Green transition & climate policy",
+      "label": "Demographic change & skills",
       "count": 8,
       "weight": 2
     },
@@ -72,22 +67,27 @@
     {
       "label": "Foreign direct investment",
       "count": 6,
-      "weight": 1
+      "weight": 2
+    },
+    {
+      "label": "Green transition & climate policy",
+      "count": 6,
+      "weight": 2
     },
     {
       "label": "Input–output analysis",
       "count": 6,
-      "weight": 1
+      "weight": 2
     },
     {
       "label": "Interactive dashboards & data tools",
       "count": 6,
-      "weight": 1
+      "weight": 2
     },
     {
       "label": "Urban & regional economics",
       "count": 6,
-      "weight": 1
+      "weight": 2
     },
     {
       "label": "Digitalisation & ICT",
